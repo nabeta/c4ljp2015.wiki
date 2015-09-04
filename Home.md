@@ -38,7 +38,7 @@ http://www.niso.org/apps/group_public/download.php/11773/CounterJR1-R4.xlsx)
 * [LibreOffice](https://ja.libreoffice.org/)
 * [Java SE 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [Elasticsearch](https://www.elastic.co/products/elasticsearch)
-  * Zipファイルをダウンロードしてください
+  * ZIPファイルをダウンロードしてください
 
 # スクリプトの実行方法
 
