@@ -54,7 +54,7 @@ $ sqlite3 erms.db
 sqlite> SELECT title FROM journals LIMIT 10 ORDER BY download;
 ```
 
-### Elasticsearchへのインポート
+## Elasticsearchへのインポート
 ```sh
 $ cd ~/elasticsearch/
 $ bin/elasticsearch
