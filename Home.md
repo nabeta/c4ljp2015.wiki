@@ -5,7 +5,7 @@
 ## 誰でも入手できるもの
 
 * [Scopusのタイトルリスト](http://www.elsevier.com/solutions/scopus/content)
-  * [XLSファイル](http://www.elsevier.com/__data/assets/excel_doc/0015/91122/title_list.xlsx)
+  * [XLSXファイル](http://www.elsevier.com/__data/assets/excel_doc/0015/91122/title_list.xlsx)
   * タイトル、ISSN、[SNIP](http://www.journalmetrics.com/snip.php)、分野情報などを含む
 
 * [Essential Science Indicatorsのタイトルリスト](http://ipscience-help.thomsonreuters.com/incitesLive/ESIGroup/overviewESI/scopeCoverageESI.html)
