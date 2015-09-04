@@ -12,7 +12,7 @@
   * [XLSXファイル](http://ipscience-help.thomsonreuters.com/incitesLive/8289-TRS/version/default/part/AttachmentData/data/ESIMasterJournalList-0716015.xlsx)
   * タイトル、ISSN、分野情報を含む
 
-* [DOAJ](https://doaj.org/)
+* [DOAJのタイトルリスト](https://doaj.org/)
   * [CSVファイル](https://doaj.org/csv)
   * タイトル、ISSN、URL、出版社、ライセンス、その他オープンアクセスに関する情報を含む
 
