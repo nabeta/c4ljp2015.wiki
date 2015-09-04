@@ -40,6 +40,12 @@ http://www.niso.org/apps/group_public/download.php/11773/CounterJR1-R4.xlsx)
 * [Elasticsearch](https://www.elastic.co/products/elasticsearch)
   * ZIPファイルをダウンロードしてください
 
+Rubyのライブラリをインストールしてください。
+
+```sh
+$ gem install library_stdnums sinatra
+```
+
 # スクリプトの実行方法
 
 ## TSVファイルのインポート
